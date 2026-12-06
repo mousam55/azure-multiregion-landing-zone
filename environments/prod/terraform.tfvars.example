@@ -1,0 +1,2 @@
+environment = "prod"
+regions     = ["centralindia", "eastus"]
